@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy Jhonathan Burrel👋
 
-<!--
-**Jaby1202/Jaby1202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero Mecatrónico orientado a automatización de procesos y desarrollo de aplicaciones internas.
 
-Here are some ideas to get you started:
+## En qué trabajo
+- Desarrollo de aplicaciones web para gestión de clientes, inventario y procesos operativos.
+- Automatización de tareas repetitivas con Python, Excel y CSV.
+- Integración de datos mediante SQL, PostgreSQL y APIs REST.
+- Pruebas funcionales y validación de flujos de usuario.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+- JavaScript, TypeScript básico, React, Next.js y Node.js
+- PostgreSQL, Prisma, SQL y APIs REST
+- Python básico para automatización
+- Git, GitHub, Postman y Excel
+
+## Proyecto destacado
+🔹 **Corex**: sistema web para gestionar clientes, inventario y procesos operativos de microempresas.
+
+## Contacto
+- LinkedIn: [Jhonathan Arvey Burrel Yopasa](https://www.linkedin.com/in/jhonathan-arvey-burrel-yopasa-044540241)
