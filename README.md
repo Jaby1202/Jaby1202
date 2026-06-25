@@ -16,6 +16,7 @@ Ingeniero Mecatrónico orientado a automatización de procesos y desarrollo de a
 
 ## Proyecto destacado
 🔹 **Corex**: sistema web para gestionar clientes, inventario y procesos operativos de microempresas.
+- 🔷 **[Corex Inventory](https://jaby1202.github.io/corex-inventory-js/)** — Dashboard de gestión de inventario para microempresas construido con HTML, CSS y JavaScript vanilla.
 
 ## Contacto
 - LinkedIn: [Jhonathan Arvey Burrel Yopasa](https://www.linkedin.com/in/jhonathan-arvey-burrel-yopasa-044540241)
